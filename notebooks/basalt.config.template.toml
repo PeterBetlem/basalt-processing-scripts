@@ -1,0 +1,24 @@
+# Basalt notebook configuration template.
+#
+# 1. Copy this file to `basalt.config.toml` in the same folder (START_HERE.ipynb can do it for you).
+# 2. Uncomment and fill in the lines you need. Use absolute paths; forward slashes work on Windows.
+#
+# `basalt.config.toml` is git-ignored, so site-specific locations stay on your machine.
+# A real BASALT_* environment variable (for example BASALT_DATA_BASE) overrides the matching entry.
+# Restart the notebook kernel after editing this file.
+
+[paths]
+# Directory that contains the `BagIt` folder of the deposited data. Required.
+# data_base = "D:/Basalt"
+
+# Where generated HDF5, tables, transforms and handoffs are written (default: ./outputs).
+# output_root = "D:/Basalt_outputs"
+
+# Pre-test processed data, only if it is not at <data_base>/BagIt/CT/pre-test/.
+# pretest_processed_zip = "D:/Basalt/BagIt/CT/pre-test/processed.zip"
+# pretest_processed_dir = "D:/Basalt/BagIt/CT/pre-test/processed/data"
+
+# Reuse a finished run instead of recalculating (notebooks 00, 05, 06, 07).
+# pretest_existing_run = ""
+# cohort_existing_run = ""
+# cohort_run = ""

@@ -1,0 +1,17 @@
+{
+  "selection_basis": "Coordinates selected from raw-only overview planes before calculating filtered-image assessment metrics; examples are inspection targets, not independently validated material labels.",
+  "raw_z_planes": [250, 550, 850],
+  "local_half_depth_voxels": 4,
+  "manual_cutoff": 21000,
+  "minimum_local_region_voxels": 9,
+  "kernel_size_factor": 3,
+  "smallest_feature_policy": "No validated minimum pore/throat size has been specified. Do not automatically accept or reject filters from a voxel-count cutoff; the nine-voxel region cutoff only suppresses tiny local components in the overlap diagnostic.",
+  "rois": [
+    {"id": "R1", "name": "Matrix texture", "raw_z": 250, "xyxy": [440, 620, 520, 700], "matrix_dispersion": true},
+    {"id": "R2", "name": "Small pore candidates", "raw_z": 250, "xyxy": [500, 470, 640, 610], "matrix_dispersion": false},
+    {"id": "R3", "name": "Narrow connection candidates", "raw_z": 850, "xyxy": [440, 390, 580, 570], "matrix_dispersion": false},
+    {"id": "R4", "name": "Vesicle rim / infill candidates", "raw_z": 550, "xyxy": [480, 400, 650, 550], "matrix_dispersion": false},
+    {"id": "R5", "name": "Large vesicle", "raw_z": 250, "xyxy": [330, 330, 490, 530], "matrix_dispersion": false},
+    {"id": "R6", "name": "Central matrix / ring check", "raw_z": 550, "xyxy": [410, 460, 550, 600], "matrix_dispersion": true}
+  ]
+}

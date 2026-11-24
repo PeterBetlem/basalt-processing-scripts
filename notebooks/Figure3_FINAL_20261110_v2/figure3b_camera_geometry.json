@@ -1,0 +1,157 @@
+{
+  "camera": {
+    "median_landmark_error_px": 1.7215770483016968,
+    "camera_position_xyz": [
+      -40.08472252602699,
+      54.42260124139103,
+      8.047344632143671
+    ],
+    "camera_axis_angle": [
+      -0.6962064393787383,
+      -0.5836679651533256,
+      0.4178855109014377,
+      2.231535391240566
+    ],
+    "image": "C:\\tmp\\basalt_figure3_loaded_reference_20261108\\camera_refinement\\refine2_candidate_1.png",
+    "camera_height_angle_degrees": 44.9023,
+    "camera_focal_distance": 87.872,
+    "camera_near_distance": 50,
+    "camera_far_distance": 130,
+    "projection": "perspective",
+    "render_size_pixels": [
+      1200,
+      1400
+    ],
+    "paper_crop_xywh_pixels": [
+      325,
+      267,
+      550,
+      866
+    ],
+    "matched_landmarks": 70,
+    "initial_error_px": 16.499317169189453,
+    "validation_method": "fresh native renders; SIFT manuscript landmarks, camera-only finite differences and optical-flow refinement",
+    "schema_version": 1,
+    "purpose": "Original Figure 3 drawing-angle recovery using the already-loaded original porosity project",
+    "date": "2026-11-08",
+    "viewer": 0,
+    "rotation_convention": "Avizo camera axis-angle (axis xyz; angle in radians)",
+    "native_units": "mm",
+    "reference_image_sha256": "ff0cf1b719f113e1cef188cca7f03b3c147d9acec97dea58fe893c87ddbdc86a",
+    "reference_panel_crop_xywh": [
+      220,
+      0,
+      275,
+      433
+    ],
+    "data_policy": "Reuse currently loaded data and renderer modules; no volume imports",
+    "renderer_modules": [
+      "Volume Rendering(2)",
+      "Volume Rendering"
+    ],
+    "fit_limit": "Close image-based fit, not a recovery of an archived exact camera; residual includes compression, shading and feature localization."
+  },
+  "geometry": {
+    "centre_xyz_mm": [
+      38.42486688539432,
+      39.76244142320422,
+      35.76998517205
+    ],
+    "bounds_xyz_mm": [
+      24.424866885394323,
+      52.42486688539432,
+      25.762441423204223,
+      53.76244142320422,
+      16.6588819571,
+      54.881088387
+    ],
+    "axial_frame_xyz": [
+      [
+        24.424866885394323,
+        25.762441423204223,
+        35.76998517205
+      ],
+      [
+        52.42486688539432,
+        25.762441423204223,
+        35.76998517205
+      ],
+      [
+        52.42486688539432,
+        53.76244142320422,
+        35.76998517205
+      ],
+      [
+        24.424866885394323,
+        53.76244142320422,
+        35.76998517205
+      ],
+      [
+        24.424866885394323,
+        25.762441423204223,
+        35.76998517205
+      ]
+    ],
+    "longitudinal_frame_xyz": [
+      [
+        38.42486688539432,
+        25.762441423204223,
+        16.6588819571
+      ],
+      [
+        38.42486688539432,
+        53.76244142320422,
+        16.6588819571
+      ],
+      [
+        38.42486688539432,
+        53.76244142320422,
+        54.881088387
+      ],
+      [
+        38.42486688539432,
+        25.762441423204223,
+        54.881088387
+      ],
+      [
+        38.42486688539432,
+        25.762441423204223,
+        16.6588819571
+      ]
+    ],
+    "longitudinal_fixed_axis": "X",
+    "longitudinal_flip_z": true,
+    "camera_normal_xyz": [
+      -0.9303098477795286,
+      0.1560901880160377,
+      -0.33190275733947716
+    ],
+    "camera_up_xyz": [
+      0.3257958346214888,
+      -0.063963930508693,
+      -0.9432739208401588
+    ],
+    "axial_display_orientation": {
+      "screen_right_xyz": [
+        0,
+        1,
+        0
+      ],
+      "screen_up_xyz": [
+        1,
+        0,
+        0
+      ],
+      "view_direction_xyz": [
+        0,
+        0,
+        1
+      ],
+      "transpose": true,
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "convention": "Nearest cardinal in-plane orientation to camera right, preserving the viewed side of the axial plane"
+    }
+  },
+  "source_note": "One-time copy of established manuscript view settings; no Avizo runtime input or processed image data"
+}

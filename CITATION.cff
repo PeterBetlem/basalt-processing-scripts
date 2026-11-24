@@ -1,0 +1,48 @@
+cff-version: "1.2.0"
+message: "If you use these scripts, please cite the software using these metadata."
+title: 'Scripts used in "X-ray micro-computed tomography imaging and resistivity measurements of a basalt sample during core flooding"'
+abstract: >-
+  Processing scripts for basalt core-flooding X-ray micro-computed
+  tomography, pump, electrical-resistance, and permeability data.
+authors:
+  - family-names: Betlem
+    given-names: Peter
+    orcid: "https://orcid.org/0000-0002-6017-9415"
+    affiliation: "Norwegian Geotechnical Institute, Oslo, Norway; The University Centre in Svalbard, Longyearbyen, Norway"
+    email: peter.betlem@ngi.no
+  - family-names: Griffiths
+    given-names: Luke
+    orcid: "https://orcid.org/0000-0002-7546-2571"
+    affiliation: "Norwegian Geotechnical Institute, Oslo, Norway"
+  - family-names: Soldal
+    given-names: Magnus
+    orcid: "https://orcid.org/0000-0002-2191-0113"
+    affiliation: "Norwegian Geotechnical Institute, Oslo, Norway"
+  - family-names: Park
+    given-names: Joonsang
+    orcid: "https://orcid.org/0000-0001-6688-875X"
+    affiliation: "Norwegian Geotechnical Institute, Oslo, Norway"
+  - family-names: Faleide
+    given-names: Thea Sveva
+    orcid: "https://orcid.org/0000-0002-9355-9668"
+    affiliation: "Norwegian Geotechnical Institute, Oslo, Norway"
+  - family-names: Skurtveit
+    given-names: Elin
+    orcid: "https://orcid.org/0000-0002-0444-6064"
+    affiliation: "Norwegian Geotechnical Institute, Oslo, Norway; The University of Oslo, Oslo, Norway"
+contact:
+  - family-names: Betlem
+    given-names: Peter
+    affiliation: "Norwegian Geotechnical Institute, Oslo, Norway; The University Centre in Svalbard, Longyearbyen, Norway"
+    email: peter.betlem@ngi.no
+keywords:
+  - basalt
+  - carbon capture and storage
+  - core flooding
+  - electrical resistivity
+  - image processing
+  - X-ray micro-computed tomography
+license: EUPL-1.2
+repository-code: "https://github.com/PeterBetlem/basalt-processing-scripts"
+version: "0.1.0"
+doi: "10.5281/zenodo.23920256"
